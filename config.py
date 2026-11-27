@@ -26,7 +26,7 @@ CSV_COL_LABEL = "class_name"
 # ============================================================
 # PARÁMETROS DE AUDIO
 # ============================================================
-SAMPLE_RATE = 48000
+SAMPLE_RATE = 44100
 DURATION = 10.0
 HOP_DURATION = 5.0
 N_SAMPLES = int(SAMPLE_RATE * DURATION)
