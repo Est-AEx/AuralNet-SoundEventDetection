@@ -1,0 +1,19 @@
+
+# AuralNet TINY: lo más ligero. Regresión de duración/onset COMPARTIDA entre clases.
+name: auralnet_tiny
+input: {type: cqt}
+input_norm: batch             # batch | none  (normaliza cada bin de frecuencia)
+stem: {channels: 32, kernel: 3, stride: 1}
+blocks:                       # type: conv | dsconv | res | dsres  (ds = depthwise-separable, res = residual)
+  - {type: dsres, channels: 32, kernel: 5, dilation: 1}
+  - {type: dsres, channels: 32, kernel: 5, dilation: 2}
+  - {type: dsres, channels: 32, kernel: 5, dilation: 4}
+  - {type: dsres, channels: 32, kernel: 5, dilation: 8}
+  - {type: dsres, channels: 32, kernel: 5, dilation: 16}
+norm: batch                   # batch | group | none
+act: silu                     # relu | silu | gelu
+dropout: 0.0
+head:
+  neck_channels: 0            # 0 = sin cuello
+  reg: shared                 # shared | per_class
+  attributes: [pluck, expr]   # estilos a predecir (puede ser [] o solo uno)

@@ -1,0 +1,18 @@
+
+# AuralNet WIDE: más capacidad (para comparar cuánto sube el mAP al crecer).
+name: auralnet_wide
+input: {type: cqt}
+input_norm: batch
+stem: {channels: 128, kernel: 3, stride: 1}
+blocks:
+  - {type: dsres, channels: 128, kernel: 7, dilation: 1, repeat: 2}
+  - {type: dsres, channels: 128, kernel: 7, dilation: 2, repeat: 2}
+  - {type: dsres, channels: 128, kernel: 7, dilation: 4, repeat: 2}
+  - {type: dsres, channels: 128, kernel: 7, dilation: 8, repeat: 2}
+norm: batch
+act: silu
+dropout: 0.15
+head:
+  neck_channels: 128
+  reg: per_class
+  attributes: [pluck, expr]

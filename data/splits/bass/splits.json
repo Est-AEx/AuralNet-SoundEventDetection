@@ -1,0 +1,68 @@
+{
+  "instrument": "bass",
+  "consolidated_csv": "data/consolidated/annotations_consolidated.csv",
+  "datasets_root": "/mnt/f/DATASETS",
+  "group_by": "file",
+  "stratify": "dataset",
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "n_skipped": 0,
+  "splits": {
+    "train": {
+      "n_recordings": 11,
+      "n_groups": 11,
+      "n_events": 634,
+      "duration_s": 246.0,
+      "datasets": {
+        "IDMT-SMT-BASS": 11
+      },
+      "ids": [
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/002",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/003",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/007",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/008",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/009",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/010",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/011",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/012",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/013",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/014",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/017"
+      ]
+    },
+    "val": {
+      "n_recordings": 3,
+      "n_groups": 3,
+      "n_events": 152,
+      "duration_s": 53.4,
+      "datasets": {
+        "IDMT-SMT-BASS": 3
+      },
+      "ids": [
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/001",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/004",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/015"
+      ]
+    },
+    "test": {
+      "n_recordings": 3,
+      "n_groups": 3,
+      "n_events": 162,
+      "duration_s": 52.6,
+      "datasets": {
+        "IDMT-SMT-BASS": 3
+      },
+      "ids": [
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/005",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/006",
+        "IDMT-SMT-BASS-SINGLE-TRACKS/audio/016"
+      ]
+    }
+  },
+  "consolidated_sha1": "c28ae3f4e9c7",
+  "sha1": "519f7a3cdfac"
+}

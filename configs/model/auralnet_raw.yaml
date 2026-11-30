@@ -1,0 +1,19 @@
+
+# AuralNet RAW: CNN 1D directamente sobre la forma de onda (frontend aprendido, stride = hop_length).
+name: auralnet_raw
+input: {type: raw}
+input_norm: none
+stem: {channels: 48, kernel: 2048, stride: 512}     # stride debe ser múltiplo de input.hop_length
+blocks:
+  - {type: dsres, channels: 48, kernel: 5, dilation: 1}
+  - {type: dsres, channels: 48, kernel: 5, dilation: 2}
+  - {type: dsres, channels: 48, kernel: 5, dilation: 4}
+  - {type: dsres, channels: 48, kernel: 5, dilation: 8}
+  - {type: dsres, channels: 48, kernel: 5, dilation: 16}
+norm: batch
+act: silu
+dropout: 0.1
+head:
+  neck_channels: 48
+  reg: per_class
+  attributes: [pluck, expr]

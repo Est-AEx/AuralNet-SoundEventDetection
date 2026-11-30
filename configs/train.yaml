@@ -1,0 +1,29 @@
+
+# =====================================================================
+#  AuralNet · entrenamiento  (lo usará scripts/train.py; aquí solo la prueba de sobreajuste)
+# =====================================================================
+seed: 42
+batch_size: 32
+epochs: 60
+optimizer: {name: adamw, lr: 2.0e-3, weight_decay: 1.0e-2}
+scheduler: {name: cosine, warmup_epochs: 3}
+grad_clip: 5.0
+
+loss:                         # pesos de cada término
+  w_heat: 1.0                 # focal loss del mapa de onsets (clase por celda)
+  w_dur: 0.5                  # L1 de log-duración en los onsets
+  w_off: 0.5                  # L1 del desfase sub-celda del onset
+  w_pluck: 0.2                # CE del estilo de pulsación
+  w_expr: 0.2                 # CE del estilo de expresión
+  focal_alpha: 2.0
+  focal_beta: 4.0
+
+augment:                      # solo en train
+  gain_db: 6.0                # ganancia aleatoria +-dB
+  noise_std: 0.01             # ruido gaussiano sobre el rasgo normalizado [0,1]
+
+overfit_test:
+  n_windows: 48
+  steps: 150
+  batch_size: 16
+  log_every: 25

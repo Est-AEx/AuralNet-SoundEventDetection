@@ -90,10 +90,10 @@ DROPOUT = 0.3
 # PARÁMETROS DE ENTRENAMIENTO
 # ============================================================
 BATCH_SIZE = 16
-EPOCHS = 100
+EPOCHS = 350
 LEARNING_RATE = 1e-3
 WEIGHT_DECAY = 1e-4
-PATIENCE = 15
+PATIENCE = 50
 DEVICE = "cuda"  # "cuda" o "cpu"
 
 # ============================================================

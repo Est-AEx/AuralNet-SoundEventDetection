@@ -1,0 +1,20 @@
+
+# AuralNet BASE: modelo de referencia (ligero y con buen campo receptivo).
+name: auralnet_base
+input: {type: cqt}
+input_norm: batch
+stem: {channels: 64, kernel: 3, stride: 1}
+blocks:
+  - {type: dsres, channels: 64, kernel: 5, dilation: 1}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 2}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 4}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 8}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 16}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 32}
+norm: batch
+act: silu
+dropout: 0.1
+head:
+  neck_channels: 64
+  reg: per_class              # duración/offset propios por clase (soporta polifonía con duraciones distintas)
+  attributes: [pluck, expr]

@@ -1,0 +1,25 @@
+{
+ "test": [
+  "audio/001",
+  "audio/002",
+  "audio/006"
+ ],
+ "val": [
+  "audio/016",
+  "audio/012",
+  "audio/015"
+ ],
+ "train": [
+  "audio/009",
+  "audio/014",
+  "audio/003",
+  "audio/010",
+  "audio/017",
+  "audio/005",
+  "audio/008",
+  "audio/011",
+  "audio/013",
+  "audio/004",
+  "audio/007"
+ ]
+}

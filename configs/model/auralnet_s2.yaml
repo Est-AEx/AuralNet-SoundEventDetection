@@ -1,0 +1,19 @@
+
+# AuralNet S2: submuestrea el tiempo x2 (rejilla de salida de ~23 ms) -> ~la mitad de cómputo.
+name: auralnet_s2
+input: {type: cqt}
+input_norm: batch
+stem: {channels: 64, kernel: 3, stride: 1}
+blocks:
+  - {type: dsres, channels: 64, kernel: 5, dilation: 1, stride: 2}   # stride 2 -> output_stride = 2
+  - {type: dsres, channels: 64, kernel: 5, dilation: 2}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 4}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 8}
+  - {type: dsres, channels: 64, kernel: 5, dilation: 16}
+norm: batch
+act: silu
+dropout: 0.1
+head:
+  neck_channels: 64
+  reg: per_class
+  attributes: [pluck, expr]

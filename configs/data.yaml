@@ -1,0 +1,59 @@
+
+# =====================================================================
+#  AuralNet · datos y preprocesamiento  (editable)
+#  El TIPO de entrada (cqt | raw) lo decide el YAML del modelo; el
+#  pipeline se adapta (rasgos, tamaño de ventana y rejilla de etiquetas).
+# =====================================================================
+instrument: bass              # bass | guitar
+seed: 42
+
+audio:
+  sr: 44100                   # frecuencia de muestreo común (calidad CD)
+  peak_normalize: true        # cada pista se normaliza a pico 1 antes de extraer rasgos
+
+window:                       # tamaño de entrada UNIFICADO para todas las pistas
+  seconds: 4.0                # duración de cada ventana
+  hop_seconds: 2.0            # paso entre ventanas (solape = seconds - hop_seconds)
+  keep_empty_prob: 0.25       # prob. de conservar ventanas SIN eventos en train (0..1)
+
+input:
+  hop_length: 512             # muestras por frame (86.1 frames/s a 44.1 kHz)
+  cqt:                        # solo se usa si el modelo declara input.type = cqt
+    fmin_hz: 32.703           # C1 = MIDI 24 (alineado con A4 = 440 Hz)
+    n_bins: 96                # 8 octavas -> hasta ~7.9 kHz
+    bins_per_octave: 12
+    db_floor: -80.0           # piso en dB (se mapea a 0)
+    db_ceil: 10.0             # techo en dB (se mapea a 1)
+
+labels:
+  class_space: position       # position = cuerda x traste | pitch = nota MIDI
+  gaussian_sigma: 1.0         # ancho del pico de onset (en celdas de la rejilla de salida)
+  min_duration_sec: 0.02      # duración mínima que se acepta/regresa
+  style_radius: 1             # celdas vecinas al onset que también supervisan el estilo
+  vocab:                      # vocabulario UNIÓN bajo + guitarra. Van entre comillas: NO sin comillas YAML lo lee como False
+    pluck: ["FS", "PK", "MU", "SP", "ST"]
+    expr: ["NO", "HA", "DN", "BE", "VI", "SL", "FL", "ST", "TR"]
+
+instruments:
+  bass:
+    n_strings: 4
+    tuning_midi: [28, 33, 38, 43]             # E1 A1 D2 G2  (cuerda 1 = la más grave)
+    max_fret: 24
+    root_key: BASS_DATASET_ROOT               # constante de config.py con la ruta del dataset
+    subsets: null                             # null = todo
+  guitar:
+    n_strings: 6
+    tuning_midi: [40, 45, 50, 55, 59, 64]     # E2 A2 D3 G3 B3 E4
+    max_fret: 24
+    root_key: GUITAR_DATASET_ROOT
+    subsets: [dataset1, dataset2, dataset3]   # dataset4 no tiene pitch/cuerda por nota
+
+split:                        # el split es POR PISTA (evita fuga de datos)
+  val_frac: 0.15
+  test_frac: 0.15
+
+paths:
+  processed_dir: data/processed
+
+dev:
+  max_tracks: null            # limita el nº de pistas (pruebas rápidas)

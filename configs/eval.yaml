@@ -1,0 +1,10 @@
+
+# =====================================================================
+#  AuralNet · evaluación estilo YOLO (mAP con IoU temporal 1D)
+# =====================================================================
+iou_thresholds: {start: 0.50, stop: 0.95, step: 0.05}   # mAP50 y mAP50-95
+class_keys: [position, pitch]   # position = (cuerda,traste) | pitch = nota MIDI derivada
+conf_thr: 0.01                  # umbral mínimo al decodificar (mAP necesita umbral bajo)
+max_det_per_window: 100
+merge_iou: 0.50                 # NMS 1D al unir ventanas solapadas
+merge_onset_tol_sec: 0.05       # además suprime duplicados con onsets a < 50 ms

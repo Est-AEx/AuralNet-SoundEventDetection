@@ -1,0 +1,72 @@
+{
+  "n_pred": 92,
+  "n_gt": 162,
+  "note_p": 0.4782608695652174,
+  "note_r": 0.2716049382716049,
+  "note_f1": 0.3464566929133858,
+  "pitch_f1": 0.3464566929133858,
+  "position_acc": 1.0,
+  "note_offset_f1": 0.1889763779527559,
+  "onset_mae_ms": 12.48629663986816,
+  "offset_mae_ms": 77.02900938705181,
+  "dur_mae_ms": 76.42562408208852,
+  "pluck_p": 1.0,
+  "pluck_r": 0.18181818181818182,
+  "pluck_f1": 0.3076923076923077,
+  "pluck_acc": 0.18181818181818182,
+  "pluck_per_class": {
+    "PK": {
+      "p": 1.0,
+      "r": 0.18181818181818182,
+      "f1": 0.3076923076923077,
+      "support": 44
+    }
+  },
+  "expr_p": 1.0,
+  "expr_r": 1.0,
+  "expr_f1": 1.0,
+  "expr_acc": 1.0,
+  "expr_per_class": {
+    "NO": {
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0,
+      "support": 44
+    }
+  },
+  "recall_poly1": 0.2716049382716049,
+  "n_gt_poly1": 162,
+  "recall_poly2": NaN,
+  "n_gt_poly2": 0,
+  "recall_poly3plus": NaN,
+  "n_gt_poly3plus": 0,
+  "map50": 0.18823734314743087,
+  "map50_95": 0.10638585501567958,
+  "ap50_per_class": {
+    "0": 0.0,
+    "3": 0.4,
+    "4": 0.0,
+    "6": 0.0,
+    "25": 0.0,
+    "26": 0.125,
+    "27": 0.6574074074074074,
+    "30": 0.4166666666666667,
+    "31": 0.0,
+    "50": 0.0,
+    "53": 0.29591464456596034,
+    "55": 0.9285714285714286,
+    "56": 0.0,
+    "58": 0.0,
+    "77": 0.0
+  },
+  "mono_or_string_violations": 25,
+  "threshold": 0.3,
+  "params": 37496,
+  "macs_per_window": 4496000,
+  "receptive_field_s": 0.4528798185941043,
+  "latency_ms_per_window": 1.0044217109680176,
+  "window_s": 2.5,
+  "peak_mem_mb": 36.119140625,
+  "split": "test",
+  "checkpoint": "/home/aexxtool/AuralNet_SED-Gui-Bass/runs/bass/cnn1d_nano/best.pt"
+}
