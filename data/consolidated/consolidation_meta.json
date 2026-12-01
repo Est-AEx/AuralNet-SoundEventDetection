@@ -1,7 +1,6 @@
 {
   "datasets_root": "/mnt/f/DATASETS",
   "datasets": [
-    "GuitarSet",
     "IDMT-SMT-GUITAR",
     "IDMT-SMT-BASS"
   ],
@@ -9,7 +8,7 @@
     "mic",
     "mix"
   ],
-  "n_recordings": 1034,
-  "n_notes": 68588,
+  "n_recordings": 674,
+  "n_notes": 6112,
   "n_skipped": 516
 }
