@@ -183,7 +183,7 @@
   "params": 1674282,
   "macs_per_window": 1864008192,
   "receptive_field_s": 0.81,
-  "latency_ms_per_window": 11.526775360107422,
+  "latency_ms_per_window": 9.719264507293701,
   "window_s": 2.5,
   "peak_mem_mb": 72.1357421875,
   "split": "test",

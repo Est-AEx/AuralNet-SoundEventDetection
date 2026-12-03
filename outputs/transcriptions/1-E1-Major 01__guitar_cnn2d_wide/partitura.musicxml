@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1"><work><work-title>1-E1-Major 01 · guitar/cnn2d_wide</work-title></work>
+<part-list><score-part id="P1"><part-name>Guitarra</part-name></score-part></part-list>
+<part id="P1">
+<measure number="1">
+<attributes><divisions>4</divisions><key><fifths>0</fifths></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line><clef-octave-change>-1</clef-octave-change></clef></attributes>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>60</per-minute></metronome></direction-type><sound tempo="60"/></direction>
+<note><pitch><step>C</step><octave>4</octave></pitch><duration>6</duration><tie type="start"/><voice>1</voice><type>quarter</type><dot/><notations><tied type="start"/><technical><string>2</string><fret>1</fret></technical></notations></note>
+<note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration><tie type="stop"/><voice>1</voice><type>16th</type><notations><tied type="stop"/><technical><string>2</string><fret>1</fret></technical></notations></note>
+<note><rest/><duration>8</duration><voice>1</voice><type>half</type></note>
+<note><rest/><duration>1</duration><voice>1</voice><type>16th</type></note>
+<backup><duration>16</duration></backup>
+<note><pitch><step>F</step><octave>2</octave></pitch><duration>4</duration><tie type="start"/><voice>2</voice><type>quarter</type><notations><tied type="start"/><technical><string>6</string><fret>1</fret></technical></notations></note><note><chord/><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><tie type="start"/><voice>2</voice><type>quarter</type><notations><tied type="start"/><technical><string>4</string><fret>3</fret></technical></notations></note><note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>4</duration><tie type="start"/><voice>2</voice><type>quarter</type><notations><tied type="start"/><technical><string>3</string><fret>2</fret></technical></notations></note><note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>4</duration><tie type="start"/><voice>2</voice><type>quarter</type><notations><tied type="start"/><technical><string>1</string><fret>1</fret></technical></notations></note>
+<note><pitch><step>F</step><octave>2</octave></pitch><duration>1</duration><tie type="stop"/><voice>2</voice><type>16th</type><notations><tied type="stop"/><technical><string>6</string><fret>1</fret></technical></notations></note><note><chord/><pitch><step>F</step><octave>3</octave></pitch><duration>1</duration><tie type="stop"/><voice>2</voice><type>16th</type><notations><tied type="stop"/><technical><string>4</string><fret>3</fret></technical></notations></note><note><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>1</duration><tie type="stop"/><voice>2</voice><type>16th</type><notations><tied type="stop"/><technical><string>3</string><fret>2</fret></technical></notations></note><note><chord/><pitch><step>F</step><octave>4</octave></pitch><duration>1</duration><tie type="stop"/><voice>2</voice><type>16th</type><notations><tied type="stop"/><technical><string>1</string><fret>1</fret></technical></notations></note>
+<note><rest/><duration>8</duration><voice>2</voice><type>half</type></note>
+<note><rest/><duration>3</duration><voice>2</voice><type>eighth</type><dot/></note>
+</measure>
+</part></score-partwise>

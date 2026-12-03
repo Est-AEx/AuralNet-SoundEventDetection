@@ -10,5 +10,7 @@
   ],
   "n_recordings": 674,
   "n_notes": 6112,
-  "n_skipped": 516
+  "n_skipped": 516,
+  "n_weak_recordings": 506,
+  "n_weak_rows": 66568
 }
